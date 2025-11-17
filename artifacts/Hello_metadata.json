@@ -1,0 +1,59 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "welcome",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/hello.sol": "Hello"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/hello.sol": {
+			"keccak256": "0x20048b37f77996f40f30a7f8515a28721706c340a4b3717e5c6cc4ac567338c3",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://05f5f1f39b84a351f8717e25ad99fd44894a5df9b106c655956edd635f8a4d1b",
+				"dweb:/ipfs/QmfBbxUpZ4Ryv1HuCTm9FLyX9BN9G8RfB1NuCyVjqrx9pu"
+			]
+		}
+	},
+	"version": 1
+}

@@ -1,0 +1,83 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "a",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "b",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "op",
+						"type": "uint256"
+					}
+				],
+				"name": "callOperation",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/Calculate.sol": "Calculate"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/Calculate.sol": {
+			"keccak256": "0x7f0ec2312bb4d7e8419cae587a93c21540cf7a24e56636e6d67e33f7202bda68",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://c3f227a701ac5da4e7a5a85d7fd7fcc4a9b435a99121115be73b7375a44e55d3",
+				"dweb:/ipfs/QmTaSmNa2TxcJoZacapApo1aX2QGZzL7pRQvvq8TURuAse"
+			]
+		},
+		"contracts/CalculatorLogic.sol": {
+			"keccak256": "0x4e4f3836bceaed699095f0f5a0ab0d123d1e1169192ec93e73cd2a8509a12b66",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://cff9892408edbcd773d1666f297cbbfe941b89294f46efeb4e738ce66f39de45",
+				"dweb:/ipfs/QmZ1nsQ5DRMqBoBURpYZtzsCACfEbSYo8yaeCYmWQmHP1S"
+			]
+		}
+	},
+	"version": 1
+}
